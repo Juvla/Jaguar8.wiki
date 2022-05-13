@@ -1,4 +1,4 @@
-Welcome to the Jaguar8 wiki!
+Welcome to the ʜᴇʀᴏᴋᴜ.ʙᴏᴛ ᴡiki!
 Welcome to Termux!
 
 Wiki:            https://wiki.termux.com
